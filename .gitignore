@@ -1,2 +1,10 @@
-#dataset folder
+# Dataset mentah (Kaggle, .rar ber-password) -- tidak di-commit, cukup data_cache.npz
 archive/
+
+# Output yang bisa dibuat ulang dari finetune.ipynb
+hasil/prediksi_test.npz
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
